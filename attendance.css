@@ -1,0 +1,145 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 40px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+}
+
+.login-btn {
+    background: #0d3b66;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 5px;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 40px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+}
+
+.login-btn {
+    background: #0d3b66;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 5px;
+}
+
+
+.container {
+    width: 85%;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.page-title {
+    border: 3px solid #2f80ed;
+    padding: 15px;
+    font-size: 24px;
+    background: #fff;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.filters select,
+.filters input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+
+.table-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #ccc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #e9eef5;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+td:last-child {
+    text-align: center;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.primary {
+    background: linear-gradient(to right, #2d6cdf, #1b4db1);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.secondary {
+    background: #e0e0e0;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+@media (max-width: 768px) {
+
+    .filters {
+        flex-direction: column;
+    }
+
+    .btn-group {
+        justify-content: center;
+    }
+}

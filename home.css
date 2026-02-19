@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+}
+
+.navbar nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #333;
+}
+
+.login-btn {
+    background: #0d3b66;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+}
+
+
+.hero {
+    margin: 30px auto;
+    width: 90%;
+    height: 400px;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+                url("hero.jpg") center/cover no-repeat;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content {
+    color: white;
+    max-width: 600px;
+}
+
+.primary-btn {
+    margin-top: 15px;
+    background: #0d3b66;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+}
+
+.section {
+    padding: 50px 8%;
+}
+
+.section h2 {
+    margin-bottom: 10px;
+}
+
+.section-desc {
+    margin-bottom: 30px;
+    color: gray;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #dbe2ea;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.light-bg {
+    background: #f9fbfd;
+}
+
+
+.footer {
+    background: #4c6a88;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer-links a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+}
